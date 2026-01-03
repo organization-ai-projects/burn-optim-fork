@@ -71,7 +71,7 @@ test-memory-checks = ["burn-fusion/memory-checks"]
 [dependencies]
 
 # ** Please make sure all dependencies support no_std when std is disabled **
-burn-core = { path = "../burn-core", version = "=0.20.0-pre.6", default-features = false }
+burn-core = { git = "https://github.com/organization-ai-projects/burn-core-fork.git", branch = "main", version = "=0.20.0-pre.6", default-features = false }
 burn-collective = { path = "../burn-collective", version = "=0.20.0-pre.6", optional = true, default-features = false }
 
 num-traits = { workspace = true }
